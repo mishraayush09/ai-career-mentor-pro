@@ -1,0 +1,14 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="180" height="180" rx="37" fill="#7C3AED"/>
+  <!-- Brain icon paths, simplified for favicon use -->
+  <g transform="translate(34,34) scale(1.25)">
+    <!-- Left brain lobe -->
+    <path d="M45 28C45 20.268 38.732 14 31 14C23.268 14 17 20.268 17 28C17 30.5 17.7 32.8 18.9 34.8C16.1 36.8 14 40.2 14 44C14 50.6 19.4 56 26 56C26.7 56 27.4 55.9 28.1 55.8C29.3 58.3 31.9 60 35 60C38.1 60 40.7 58.3 41.9 55.8C42.6 55.9 43.3 56 44 56C48.4 56 52 52.4 52 48C52 45.3 50.7 42.9 48.6 41.3C50.7 39 52 36 52 32.7C52 30.2 50.9 27.9 49.2 26.3C47.4 26.1 46.2 26.9 45 28Z" fill="white"/>
+    <!-- Right brain lobe -->
+    <path d="M69 28C67.8 26.9 66.6 26.1 64.8 26.3C63.1 27.9 62 30.2 62 32.7C62 36 63.3 39 65.4 41.3C63.3 42.9 62 45.3 62 48C62 52.4 65.6 56 70 56C70.7 56 71.4 55.9 72.1 55.8C73.3 58.3 75.9 60 79 60C82.1 60 84.7 58.3 85.9 55.8C86.6 55.9 87.3 56 88 56C94.6 56 100 50.6 100 44C100 40.2 97.9 36.8 95.1 34.8C96.3 32.8 97 30.5 97 28C97 20.268 90.732 14 83 14C75.268 14 69 20.268 69 28Z" fill="white" opacity="0.9"/>
+    <!-- Center connection -->
+    <path d="M52 44H62" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <!-- Stem -->
+    <path d="M57 60V72" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
